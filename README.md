@@ -1,1 +1,3 @@
-<img width="1588" height="2246" alt="preview" src="https://github.com/user-attachments/assets/cdf63751-8ca7-434c-9b2e-ec2eb655afc3" />
+<img width="1271" height="1800" alt="Copy of CopsTA-Brochure_1" src="https://github.com/user-attachments/assets/387e7585-4841-48ef-b56a-225ed8a123b0" />
+<img width="1271" height="1800" alt="Copy of CopsTA-Brochure_2" src="https://github.com/user-attachments/assets/7b194391-a189-4e1b-a961-486e07c92d18" />
+
